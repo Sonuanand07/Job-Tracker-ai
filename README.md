@@ -6,8 +6,8 @@ An AI-ready, Gmail-integrated job-application tracker built with Vite, React, Ty
 
 ## 🌐 Live Demo
 
-🔗 **Deployed App:** [https://YOUR-VERCEL-LINK](https://YOUR-VERCEL-LINK)
-🔗 **Repository:** [https://github.com/Sonuanand07/job-trackr-ai-82](https://github.com/Sonuanand07/job-trackr-ai-82)
+🔗 **Deployed App:** [https://YOUR-VERCEL-LINK](https://YOUR-VERCEL-LINK)](https://job-tracker-ai-three.vercel.app/)
+🔗 **Repository:** [https://github.com/Sonuanand07/job-trackr-ai-82](https://github.com/Sonuanand07/job-trackr-ai-82](https://github.com/Sonuanand07/Job-Tracker-ai)
 
 ---
 
